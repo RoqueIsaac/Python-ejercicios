@@ -5,15 +5,16 @@
 ## Introduction
 
 
-This repository consists of a series of exercises that helped me learn how to program in Python, 
+This repository consists of a series of exercises that helped me in the journery to learn how to program in Python, 
 as part of Dr. Angela Yu’s program: "100 Days of Code - The Complete Python Pro Bootcamp" in Udemy
 
 
 
-## List Favs
+## List of Favs
 
 | Name      | Description |
 | ----------- | ----------- |
+| rock_paper_scissors | Classic game |
 | Snake       | Classic Snake game |
 | TurtleCrossing_game | Move safe your turtle to the other side |
 | Guess_US_States_Game | Type a state name, if is right, it will show in the map |
