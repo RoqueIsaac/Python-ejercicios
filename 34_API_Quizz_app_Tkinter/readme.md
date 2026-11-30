@@ -5,13 +5,18 @@
 
 ## Introduction
 
-This program helps you to learn french, you will see a french word, user have 2 seconds to hit check mark button to tell the program
-that already know it, after 2 seconds you will see the english translation.
+This game involves answering True or False to a series of 10 questions from one of the following categories.
+    *VideoGames*
+    *BoardGames*
+    *Nature*
+    *Computer&Science*
+    *Math*
+    *Sports*
+    *Geography*
+    *Animals*
+    *Vehicles*
 
-The first time running the program, loads words from french_words.csv file, but when you hit the check_mark button, 
-that word will be remove from the list and new file is created (words_to_learn.csv) only with the words to learn. Next time you run the program, 
-it loads the words_to_learn.csv, if you want to start over just remove words_to_learn.csv file
-
+The list of questions is retrieved via an API from a **https://opentdb.com/api_config.php**, by passing parameters for the number of questions, the category, and the type (True/False), `data.py` file handles this process
 
 
 ## Dependencies
@@ -19,11 +24,11 @@ it loads the words_to_learn.csv, if you want to start over just remove words_to_
 | File      | Description |
 | ----------- | ----------- |
 | main.py       | main program file |
-| data/french_words.csv | loaad data first time |
-| images  | |
-| card_front.png | front of the card   |
-| card_back.png | back of the card |
-| right.pnh | image for check_mark button |
-| wrong.png | image for x button |
+| data.py | retrieve data from API call |
+| question_model.py  | Question Class, question properties -> text, answer, category |
+| quiz_brain.py | QuizBrain Class, recieved a listt of Question objects, properties and methods to handle Question list   |
+| ui.py | Tkinter interface |
+| right.png | image for Ok button |
+| wrong.png | image for Wrong button |
 
 
