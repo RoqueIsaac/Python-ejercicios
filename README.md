@@ -15,6 +15,7 @@ as part of Dr. Angela Yu’s program: "100 Days of Code - The Complete Python Pr
 | Name      | Description |
 | ----------- | ----------- |
 | rock_paper_scissors | Classic game |
+| Turtles_Race | choose a color and see if it wins |
 | Snake       | Classic Snake game |
 | TurtleCrossing_game | Move safe your turtle to the other side |
 | Guess_US_States_Game | Type a state name, if is right, it will show in the map |
