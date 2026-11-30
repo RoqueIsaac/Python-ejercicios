@@ -1,5 +1,5 @@
 
-# Flash Cards: frech/english words, Tkinter GUI
+# API-Quizz game, Tkinter GUI
 
 <img src="./api_quizz.PNG" alt="pass_mgn" width="100" height="100"> 
 
