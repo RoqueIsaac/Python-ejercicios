@@ -5,16 +5,8 @@
 
 ## Introduction
 
-This game involves answering True or False to a series of 10 questions from one of the following categories.
-    *VideoGames*
-    *BoardGames*
-    *Nature*
-    *Computer&Science*
-    *Math*
-    *Sports*
-    *Geography*
-    *Animals*
-    *Vehicles*
+This game involves answering True or False to a series of 10 questions from one of the following categories:
+    *VideoGames*, *BoardGames*, *Nature*, *Computer&Science*, *Math*, *Sports*, *Geography*, *Animals*, *Vehicles*
 
 The list of questions is retrieved via an API from a **https://opentdb.com/api_config.php**, by passing parameters for the number of questions, the category, and the type (True/False), `data.py` file handles this process
 
