@@ -1,6 +1,6 @@
 
 
-# Python Projects
+# Python Ejercicios / Projects
 
 ## Introduction
 
