@@ -14,6 +14,7 @@ as part of Dr. Angela Yu’s program: "100 Days of Code - The Complete Python Pr
 
 | Name      | Description |
 | ----------- | ----------- |
+| calculadora | an interesting way to call functions |
 | rock_paper_scissors | Classic game |
 | Turtles_Race | choose a color and see if it wins |
 | Snake       | Classic Snake game |
