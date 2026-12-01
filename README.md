@@ -5,8 +5,8 @@
 ## Introduction
 
 
-This repository consists of a series of exercises that helped me in the journery to learn how to program in Python, 
-as part of Dr. Angela Yu’s program: "100 Days of Code - The Complete Python Pro Bootcamp" in Udemy
+This repository consists of a series of exercises that help me in my journery to learn Python, 
+as part of Dr. Angela Yu’s program: "100 Days of Code - The Complete Python Pro Bootcamp" in Udemy, and Cisco Essentials
 
 
 
